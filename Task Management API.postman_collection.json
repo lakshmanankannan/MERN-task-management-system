@@ -1,0 +1,229 @@
+{
+  "info": {
+    "_postman_id": "afe30947-4af5-4ab6-997e-a16929994a4d",
+    "name": "Task Management API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52552987",
+    "_collection_link": "https://go.postman.co/collection/52552987-afe30947-4af5-4ab6-997e-a16929994a4d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Test Register Api",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"name\": \"Lakshmanankannan\",\r\n\"email\": \"laksh1998@gmail.com\",\r\n\"password\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/auth/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "auth",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Test Login Api",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"email\": \"lakshman@gmail.com\",\r\n\"password\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Test Get Tasks API",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjNiYThhZmYyYzczNjc5NzUxOGNlNyIsInJvbGUiOiJ1c2VyIiwibmFtZSI6Ikxha3NobWFuYW5rYW5uYW4iLCJpYXQiOjE3NzMzODY1ODYsImV4cCI6MTc3MzQ3Mjk4Nn0.LX8rHQAxrujBDLCNwJ5DDc71cU_gcsILy6XjmsoLO2Y",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Test Create Task",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjI2OGY5ZTY5NDJiNTY5NWE4M2RmNiIsInJvbGUiOiJ1c2VyIiwibmFtZSI6Ikxha3NobWFuIiwiaWF0IjoxNzczMzg4MjA4LCJleHAiOjE3NzM0NzQ2MDh9.E8tql4CXvfk9DmlBSkJNGmARq736pFjg2nBWH3IQICE",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"title\": \"Finish MERN Assign\",\r\n\"description\": \"Complete project submission\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Test Delete Task",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjNiYThhZmYyYzczNjc5NzUxOGNlNyIsInJvbGUiOiJ1c2VyIiwibmFtZSI6Ikxha3NobWFuYW5rYW5uYW4iLCJpYXQiOjE3NzMzODY1ODYsImV4cCI6MTc3MzQ3Mjk4Nn0.LX8rHQAxrujBDLCNwJ5DDc71cU_gcsILy6XjmsoLO2Y",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"title\": \"Finish MERN Assignment\",\r\n\"description\": \"Complete project submission\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks/69b3bd83ff2c736797518ceb",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks",
+            "69b3bd83ff2c736797518ceb"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Test Update Api",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjI2OGY5ZTY5NDJiNTY5NWE4M2RmNiIsInJvbGUiOiJ1c2VyIiwibmFtZSI6Ikxha3NobWFuIiwiaWF0IjoxNzczMzg4MjA4LCJleHAiOjE3NzM0NzQ2MDh9.E8tql4CXvfk9DmlBSkJNGmARq736pFjg2nBWH3IQICE",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"title\": \"Updated Task Title\",\r\n\"description\": \"Updated description\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks/69b3c248ff2c736797518cf2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks",
+            "69b3c248ff2c736797518cf2"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
