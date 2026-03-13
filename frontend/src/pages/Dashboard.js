@@ -39,7 +39,7 @@ function Dashboard() {
   // RUN WHEN PAGE LOADS
   useEffect(() => {
     getTasks();
-  }, []);
+  }, [getTasks]);
 
 
   // CREATE OR UPDATE TASK
@@ -176,5 +176,6 @@ function Dashboard() {
   );
 
 }
+
 
 export default Dashboard;
